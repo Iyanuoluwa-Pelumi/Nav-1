@@ -1,0 +1,142 @@
+/* -------- GENERAL SECTION --------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "roboto", sans-serif;
+    background-color: grey;
+    color: black;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ------------ HEADER SECTION ------------ */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: gray;
+    padding: 10px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0.1);
+}
+
+.nav-logo {
+    font-size: 1.2rem;
+    font-weight: 900;
+    color: white;
+}
+
+
+.nav-logo a {
+    text-decoration: none;
+    color: black;
+}
+
+.navbar {
+    position: relative;
+}
+
+.menu-close {
+    cursor: pointer;
+}
+
+.hamburger-btn {
+    display: none;
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 1000;
+    background-color: gray;
+    opacity: 0.95;
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 3rem;
+    padding: 20px 0 0 20px;
+}
+
+.sidebar li {
+    list-style: none;
+    padding: 1rem 0;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+
+.nav-list {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    position: relative;
+}
+
+.nav-list::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #f9f9f9;
+    transition: all 0.5s ease-in-out;
+}
+
+.nav-list:hover::after {
+    width: 100%;
+}
+
+.nav-list:active {
+    color: #f5f5f5;
+}
+
+footer {
+    text-align: center;
+    font-size: small;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    z-index: 1000;
+    position: fixed;
+    padding: 20px 0;
+    color: black;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0.1);
+}
+
+/* RESPONSIVE STYLE TABLET */
+@media (max-width: 1024px) {
+  /*-------------HEADER ---------*/
+  .hamburger-btn {
+    display: flex;
+  }
+
+  .sidebar {
+    width: 50%;
+  }
+
+  .nav-menu {
+    display: none;
+  }
+
+}
